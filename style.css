@@ -1106,6 +1106,19 @@ hr {
   transform: translateY(-1px);
 }
 
+.skill-tag.skill-tag-gold {
+  border-color: #d4a72c;
+  background-color: #fdf6e3;
+  color: #8a6100;
+  font-weight: 700;
+}
+
+[data-theme="dark"] .skill-tag.skill-tag-gold {
+  border-color: #b8901f;
+  background-color: #3a3018;
+  color: #f2cc60;
+}
+
 .skill-subgroups {
   display: flex;
   flex-direction: column;
