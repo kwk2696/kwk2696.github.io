@@ -511,6 +511,19 @@ hr {
   border-color: rgba(242, 139, 130, 0.4);
 }
 
+/* [AH] Agent Harness - orange */
+.pub-tag.tag-ah {
+  color: #e37400;
+  background-color: rgba(227, 116, 0, 0.08);
+  border-color: rgba(227, 116, 0, 0.3);
+}
+
+[data-theme="dark"] .pub-tag.tag-ah {
+  color: #fcad70;
+  background-color: rgba(252, 173, 112, 0.12);
+  border-color: rgba(252, 173, 112, 0.4);
+}
+
 /* [EP] Embodied Planning - teal */
 .pub-tag.tag-ep {
   color: #12a4af;
