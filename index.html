@@ -151,6 +151,19 @@
 
         <div class="demo-card">
           <div class="demo-thumb natural">
+            <video controls muted loop playsinline preload="metadata" poster="images/newyear_poster.jpg">
+              <source src="demos/newyear_2027-01-01.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="demo-body">
+            <h3 class="demo-title"><a href="demo.html#new-year-2027">Happy New Year!</a></h3>
+            <div class="demo-meta">Franka &middot; 2027.01.01</div>
+            <p class="demo-desc">New Year&rsquo;s greetings from the Physical AI team at CSI Agent Lab. (Special thanks to <span lang="ko">박은영</span>)</p>
+          </div>
+        </div>
+
+        <div class="demo-card">
+          <div class="demo-thumb natural">
             <video controls muted loop playsinline preload="metadata" poster="images/teleop_poster.jpg">
               <source src="demos/teleop_2026-10-01.mp4" type="video/mp4">
             </video>
@@ -159,19 +172,6 @@
             <h3 class="demo-title"><a href="demo.html#teleop">Teleoperation Interfaces: Leader&ndash;Follower, VR &amp; VR + Manus</a></h3>
             <div class="demo-meta">2&times; AgileX Piper &middot; UR7e + Inspire RH5DG2 &middot; UR7e + Tesollo DG-5F &middot; 2026.10.01</div>
             <p class="demo-desc">Three teleoperation setups, back to back. First, a leader&ndash;follower rig: the operator moves a pair of Piper leader arms and two follower Pipers mirror them, with the left and right end-effector paths plotted live and a top-down camera inset. Second, VR teleoperation of a UR7e fitted with an Inspire RH5DG2 13-DoF dexterous hand, seen from a third-person camera with the operator&rsquo;s view inset. Third, VR teleoperation of a UR7e with a Tesollo DG-5F hand, where Manus gloves track the operator&rsquo;s fingers, shown the same way.</p>
-          </div>
-        </div>
-
-        <div class="demo-card">
-          <div class="demo-thumb natural">
-            <video controls muted loop playsinline preload="metadata" poster="images/handover_poster.jpg">
-              <source src="demos/handover_annotated_2026-09-21.mp4" type="video/mp4">
-            </video>
-          </div>
-          <div class="demo-body">
-            <h3 class="demo-title"><a href="demo.html#cube-sort">Bimanual Cube Sorting</a></h3>
-            <div class="demo-meta">2&times; AgileX Piper &middot; 2026.09.21</div>
-            <p class="demo-desc">Two Piper arms sorting three cubes onto plates. The overlay shows the natural-language instruction, the program the LLM generated from it, and the per-arm schedule the orchestrator runs. Each arm runs in its own ROS domain under one shared workspace. An LLM turns instructions into a sequential program (Code-as-Policies); rule-based routing assigns arms and inserts arm-to-arm handovers, and orchestration decides what runs in parallel. Because these layers are separate, changing arm count or collision checks leaves the rest untouched.</p>
           </div>
         </div>
 
